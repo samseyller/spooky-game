@@ -2,6 +2,8 @@
 
 *A Halloween-themed command-line adventure — explore, survive, and escape.*
 
+![Spooky Mansion GIF](spooky-mansion.gif)
+
 ---
 
 ## 👻 Overview
